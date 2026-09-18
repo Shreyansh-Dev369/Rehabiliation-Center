@@ -1,0 +1,144 @@
+cPanel .htaccess instructions for Claude Cowork
+
+1. Open cPanel for the old simranshri.com hosting account.
+2. Go to File Manager.
+3. Find the document root for simranshri.com.
+4. Enable hidden files so .htaccess is visible.
+5. Backup the existing .htaccess before editing.
+6. Paste the redirect block below at the very top of .htaccess.
+7. Do not edit old website content.
+8. Do not create pages on simranshri.com.
+9. Save .htaccess.
+10. Test the old homepage, www homepage, and sample deep URLs.
+
+Redirect block to paste at the top:
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Run this block only for simranshri.com and www.simranshri.com.
+RewriteCond %{HTTP_HOST} !^(www\.)?simranshri\.com$ [NC]
+RewriteRule ^ - [L]
+
+# Specific redirects generated from seoMigrationMap
+RewriteRule ^about-us/?$ https://simranshri.in/about [R=301,L]
+RewriteRule ^contact-us/?$ https://simranshri.in/contact [R=301,L]
+RewriteRule ^services/?$ https://simranshri.in/services [R=301,L]
+RewriteRule ^faqs/?$ https://simranshri.in/faqs [R=301,L]
+RewriteRule ^careers/?$ https://simranshri.in/careers [R=301,L]
+RewriteRule ^donations/?$ https://simranshri.in/donations [R=301,L]
+RewriteRule ^gallery/?$ https://simranshri.in/gallery [R=301,L]
+RewriteRule ^blog/?$ https://simranshri.in/blog [R=301,L]
+RewriteRule ^certifications/?$ https://simranshri.in/about [R=301,L]
+RewriteRule ^rehabilitation/?$ https://simranshri.in/inpatient-rehabilitation [R=301,L]
+RewriteRule ^counselling-services/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-for-addiction-in-india/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/de-addiction-counselling/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/drug-addiction-counselling/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/anxiety-disorder-treatment/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/depression-counselling/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/stress-management-counselling/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/mental-health-counsellor/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/mental-health-disorder/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/mental-health-assessment/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^counselling-services/mental-health-doctors/?$ https://simranshri.in/about [R=301,L]
+RewriteRule ^post-traumatic-stress-disorder-treatment/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/drug-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/alcohol-abuse/?$ https://simranshri.in/alcohol-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/de-addiction-treatment/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^addiction-treatment/withdrawal-techniques-in-de-addiction/?$ https://simranshri.in/drug-withdrawal [R=301,L]
+RewriteRule ^addiction-treatment/detox-treatment-centre-india/?$ https://simranshri.in/detox-program-india [R=301,L]
+RewriteRule ^addiction-treatment/tobacco-addiction-treatment/?$ https://simranshri.in/tobacco-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/substance-use-disorder-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/opioid-use-disorder-treatment/?$ https://simranshri.in/opioid-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/heroin-addiction-treatment/?$ https://simranshri.in/heroin-smack-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/cocaine-addiction-treatment-centre/?$ https://simranshri.in/cocaine-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/dual-diagnosis-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/brown-sugar-addiction/?$ https://simranshri.in/brown-sugar-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/tramadol-addiction-treatment/?$ https://simranshri.in/tramadol-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/alcohol-addiction-treatment-in-noida/?$ https://simranshri.in/alcohol-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/treatment-for-alcohol-addiction-in-noida/?$ https://simranshri.in/alcohol-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/drug-addiction-treatment-in-noida/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/drug-addiction-treatment-in-delhi/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/heroin-addiction-treatment-centre-in-delhi-ncr/?$ https://simranshri.in/heroin-smack-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/cocaine-addiction-treatment-centre-in-noida/?$ https://simranshri.in/cocaine-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/cocaine-addiction-treatment-centre-in-delhi/?$ https://simranshri.in/cocaine-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/cocaine-addiction-treatment-centre-in-ghaziabad/?$ https://simranshri.in/cocaine-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/alcohol-abuse-center-in-ghaziabad/?$ https://simranshri.in/alcohol-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/drug-abuse-treatment-center-in-ghaziabad/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/hash-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/ecstasy-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/ketamine-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/oxycodone-addiction-treatment/?$ https://simranshri.in/opioid-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/vicodin-addiction-treatment/?$ https://simranshri.in/opioid-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/mephedrone-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/opiate-addiction-treatment/?$ https://simranshri.in/opioid-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/morphine-addiction-treatment/?$ https://simranshri.in/opioid-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/beer-addiction-treatment/?$ https://simranshri.in/alcohol-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/crack-cocaine-addiction-treatment/?$ https://simranshri.in/cocaine-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/dmt-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/lsd-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/methadone-addiction-treatment/?$ https://simranshri.in/opioid-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/crystal-methamphetamine-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^addiction-treatment/weed-addiction-treatment/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^rehabilitation/alcohol-rehabilitation-centre/?$ https://simranshri.in/alcohol-addiction-treatment [R=301,L]
+RewriteRule ^rehabilitation/drug-rehabilitation-centre/?$ https://simranshri.in/drug-addiction-treatment [R=301,L]
+RewriteRule ^centres/?$ https://simranshri.in/locations [R=301,L]
+RewriteRule ^centres/rehabilitation-centres-delhi/?$ https://simranshri.in/rehab-centre-delhi [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-noida/?$ https://simranshri.in/rehab-centre-noida [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-ghaziabad/?$ https://simranshri.in/rehab-centre-ghaziabad [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-faridabad/?$ https://simranshri.in/rehab-centre-faridabad [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-jaipur/?$ https://simranshri.in/rehab-centre-jaipur [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-lucknow/?$ https://simranshri.in/rehab-centre-lucknow [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-agra/?$ https://simranshri.in/rehab-centre-agra [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-kanpur/?$ https://simranshri.in/rehab-centre-kanpur [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-chandigarh/?$ https://simranshri.in/rehab-centre-chandigarh [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-meerut/?$ https://simranshri.in/rehab-centre-meerut [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-hapur/?$ https://simranshri.in/rehab-centre-hapur [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-sonipat/?$ https://simranshri.in/rehab-centre-sonipat [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-south-delhi/?$ https://simranshri.in/rehab-centre-south-delhi [R=301,L]
+RewriteRule ^centres/rehabilitation-centre-in-greater-noida/?$ https://simranshri.in/rehab-centre-greater-noida [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra/?$ https://simranshri.in/nasha-mukti-kendra-noida [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-delhi-ncr/?$ https://simranshri.in/nasha-mukti-kendra-delhi-ncr [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-noida/?$ https://simranshri.in/nasha-mukti-kendra-noida [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-ghaziabad/?$ https://simranshri.in/nasha-mukti-kendra-in-ghaziabad [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-faridabad/?$ https://simranshri.in/nasha-mukti-kendra-in-faridabad [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-agra/?$ https://simranshri.in/nasha-mukti-kendra-in-agra [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-jaipur/?$ https://simranshri.in/nasha-mukti-kendra-in-jaipur [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-lucknow/?$ https://simranshri.in/nasha-mukti-kendra-in-lucknow [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-kanpur/?$ https://simranshri.in/nasha-mukti-kendra-in-kanpur [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-chandigarh/?$ https://simranshri.in/nasha-mukti-kendra-in-chandigarh [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-meerut/?$ https://simranshri.in/nasha-mukti-kendra-in-meerut [R=301,L]
+RewriteRule ^centres/nasha-mukti-kendra-in-greater-noida/?$ https://simranshri.in/nasha-mukti-kendra-in-greater-noida [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-noida/?$ https://simranshri.in/de-addiction-centre-in-noida [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-delhi/?$ https://simranshri.in/de-addiction-centre-in-delhi [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-greater-noida/?$ https://simranshri.in/de-addiction-centre-in-greater-noida [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-faridabad/?$ https://simranshri.in/de-addiction-centre-in-faridabad [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-chandigarh/?$ https://simranshri.in/de-addiction-centre-in-chandigarh [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-agra/?$ https://simranshri.in/de-addiction-centre-in-agra [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-hapur/?$ https://simranshri.in/de-addiction-centre-in-hapur [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-aligarh/?$ https://simranshri.in/de-addiction-centre-in-aligarh [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-etah/?$ https://simranshri.in/de-addiction-centre-in-etah [R=301,L]
+RewriteRule ^centres/de-addiction-centre-in-mathura/?$ https://simranshri.in/de-addiction-centre-in-mathura [R=301,L]
+RewriteRule ^centres/mental-asylum-in-delhi-ncr/?$ https://simranshri.in/de-addiction-counselling [R=301,L]
+RewriteRule ^centres/wellness-centre/?$ https://simranshri.in/facilities [R=301,L]
+RewriteRule ^12-step-program-for-addiction/?$ https://simranshri.in/12-step-program [R=301,L]
+
+# Root redirect
+RewriteRule ^$ https://simranshri.in/ [R=301,L]
+
+# Final catch all
+RewriteRule ^(.*)$ https://simranshri.in/$1 [R=301,L]
+
+</IfModule>
+
+Post-change tests:
+- https://simranshri.com/ -> https://simranshri.in/
+- https://www.simranshri.com/ -> https://simranshri.in/
+- https://simranshri.com/contact-us -> https://simranshri.in/contact
+- https://simranshri.com/about-us -> https://simranshri.in/about
+- https://simranshri.com/centres/rehabilitation-centre-in-ghaziabad -> https://simranshri.in/rehab-centre-ghaziabad
+- https://simranshri.com/addiction-treatment/alcohol-abuse -> https://simranshri.in/alcohol-addiction-treatment
+
+Expected: first response is 301, final response is 200, no old page content renders.

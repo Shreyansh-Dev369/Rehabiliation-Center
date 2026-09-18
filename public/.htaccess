@@ -1,0 +1,10 @@
+# SimranShri Rehabilitation Centre - Public Apache / cPanel Security Configuration
+
+# Deny direct browser access to configuration files
+<FilesMatch "^(config\.php|config\.sample\.php)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Options
+Options -Indexes
