@@ -150,10 +150,10 @@ for (const url of liveTests) {
     if (![301, 308].includes(first.status)) warnings.push(`${url} currently returns ${first.status}, expected 301/308 after cPanel update.`);
     if (hops.length > 2) warnings.push(`${url} has a redirect chain of ${hops.length - 1} hops.`);
     const finalUrl = [301, 308, 302, 307].includes(last.status) && last.location ? new URL(last.location, last.url).toString() : last.url;
-    if (!finalUrl.startsWith(NEW)) warnings.push(`${url} final URL is not .in yet: ${finalUrl}`);
+    if (!finalUrl.startsWith(NEW)) warnings.push(`${url} final URL is not ${NEW} yet: ${finalUrl}`);
     if (finalUrl.startsWith(NEW)) {
       const finalRes = await fetch(finalUrl, { redirect: 'manual' });
-      if (finalRes.status === 404) errors.push(`${url} final .in target returns 404: ${finalUrl}`);
+      if (finalRes.status === 404) errors.push(`${url} final target returns 404: ${finalUrl}`);
     }
   } catch (err) {
     warnings.push(`${url} live redirect test failed: ${err.message}`);

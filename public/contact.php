@@ -158,12 +158,16 @@ if (empty($inputData) && !empty($_POST)) {
     $inputData = $_POST;
 }
 
-function sanitizeString(mixed $val, int $maxLen = 500): string {
+function sanitizeString(mixed $val, int $maxLen = 500, bool $allowLineBreaks = false): string {
     if (!is_string($val) && !is_numeric($val)) {
         return '';
     }
     $str = trim((string)$val);
-    $str = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/u', '', $str);
+    if ($allowLineBreaks) {
+        $str = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/u', '', $str);
+    } else {
+        $str = preg_replace('/[\r\n\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/u', '', $str);
+    }
     if (mb_strlen($str) > $maxLen) {
         $str = mb_substr($str, 0, $maxLen);
     }
@@ -185,7 +189,7 @@ $phone = sanitizeString($inputData['phone'] ?? '', 40);
 $relationship = sanitizeString($inputData['relationship'] ?? '', 80);
 $substance = sanitizeString($inputData['substance'] ?? '', 100);
 $urgency = sanitizeString($inputData['urgency'] ?? '', 80);
-$message = sanitizeString($inputData['message'] ?? '', 2000);
+$message = sanitizeString($inputData['message'] ?? '', 2000, true);
 $source = sanitizeString($inputData['source'] ?? 'website', 100);
 
 $attr = is_array($inputData['attribution'] ?? null) ? $inputData['attribution'] : [];
@@ -226,51 +230,68 @@ if (strlen($digitsOnly) < 8) {
 $leadId = null;
 $pdo = null;
 
-if ($dbName !== '' && $dbUser !== '') {
-    try {
-        $dsn = "mysql:host={$dbHost};port={$dbPort};dbname={$dbName};charset=utf8mb4";
-        $pdo = new PDO($dsn, $dbUser, $dbPass, [
-            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-            PDO::ATTR_EMULATE_PREPARES => false,
-        ]);
+if ($dbName === '' || $dbUser === '') {
+    error_log("[SimranShri DB Error] Database configuration missing (DB_NAME or DB_USER empty)");
+    http_response_code(500);
+    echo json_encode([
+        'success' => false,
+        'message' => 'Unable to save your request at this time. Please call us directly.'
+    ]);
+    exit;
+}
 
-        $sql = "INSERT INTO contact_submissions (
-            name, phone, relationship, substance, urgency, message, source,
-            ip_address, page_path, referrer, utm_source, utm_medium, utm_campaign,
-            utm_term, utm_content, gclid, gbraid, wbraid, email_status, created_at
-        ) VALUES (
-            :name, :phone, :relationship, :substance, :urgency, :message, :source,
-            :ip_address, :page_path, :referrer, :utm_source, :utm_medium, :utm_campaign,
-            :utm_term, :utm_content, :gclid, :gbraid, :wbraid, 'pending', NOW()
-        )";
+try {
+    $dsn = "mysql:host={$dbHost};port={$dbPort};dbname={$dbName};charset=utf8mb4";
+    $pdo = new PDO($dsn, $dbUser, $dbPass, [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES => false,
+    ]);
 
-        $stmt = $pdo->prepare($sql);
-        $stmt->execute([
-            ':name' => $name,
-            ':phone' => $phone,
-            ':relationship' => $relationship !== '' ? $relationship : null,
-            ':substance' => $substance !== '' ? $substance : null,
-            ':urgency' => $urgency !== '' ? $urgency : null,
-            ':message' => $message !== '' ? $message : null,
-            ':source' => $source !== '' ? $source : null,
-            ':ip_address' => $clientIp,
-            ':page_path' => $pagePath !== '' ? $pagePath : null,
-            ':referrer' => $referrer !== '' ? $referrer : null,
-            ':utm_source' => $utmSource !== '' ? $utmSource : null,
-            ':utm_medium' => $utmMedium !== '' ? $utmMedium : null,
-            ':utm_campaign' => $utmCampaign !== '' ? $utmCampaign : null,
-            ':utm_term' => $utmTerm !== '' ? $utmTerm : null,
-            ':utm_content' => $utmContent !== '' ? $utmContent : null,
-            ':gclid' => $gclid !== '' ? $gclid : null,
-            ':gbraid' => $gbraid !== '' ? $gbraid : null,
-            ':wbraid' => $wbraid !== '' ? $wbraid : null,
-        ]);
+    $sql = "INSERT INTO contact_submissions (
+        name, phone, relationship, substance, urgency, message, source,
+        ip_address, page_path, referrer, utm_source, utm_medium, utm_campaign,
+        utm_term, utm_content, gclid, gbraid, wbraid, email_status, created_at
+    ) VALUES (
+        :name, :phone, :relationship, :substance, :urgency, :message, :source,
+        :ip_address, :page_path, :referrer, :utm_source, :utm_medium, :utm_campaign,
+        :utm_term, :utm_content, :gclid, :gbraid, :wbraid, 'pending', NOW()
+    )";
 
-        $leadId = (int)$pdo->lastInsertId();
-    } catch (Throwable $e) {
-        error_log("[SimranShri DB Error] " . $e->getMessage());
-    }
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute([
+        ':name' => $name,
+        ':phone' => $phone,
+        ':relationship' => $relationship !== '' ? $relationship : null,
+        ':substance' => $substance !== '' ? $substance : null,
+        ':urgency' => $urgency !== '' ? $urgency : null,
+        ':message' => $message !== '' ? $message : null,
+        ':source' => $source !== '' ? $source : null,
+        ':ip_address' => $clientIp,
+        ':page_path' => $pagePath !== '' ? $pagePath : null,
+        ':referrer' => $referrer !== '' ? $referrer : null,
+        ':utm_source' => $utmSource !== '' ? $utmSource : null,
+        ':utm_medium' => $utmMedium !== '' ? $utmMedium : null,
+        ':utm_campaign' => $utmCampaign !== '' ? $utmCampaign : null,
+        ':utm_term' => $utmTerm !== '' ? $utmTerm : null,
+        ':utm_content' => $utmContent !== '' ? $utmContent : null,
+        ':gclid' => $gclid !== '' ? $gclid : null,
+        ':gbraid' => $gbraid !== '' ? $gbraid : null,
+        ':wbraid' => $wbraid !== '' ? $wbraid : null,
+    ]);
+
+    $leadId = (int)$pdo->lastInsertId();
+} catch (Throwable $e) {
+    error_log("[SimranShri DB Error] " . $e->getMessage());
+}
+
+if (!$pdo || !$leadId) {
+    http_response_code(500);
+    echo json_encode([
+        'success' => false,
+        'message' => 'Unable to save your request at this time. Please call us directly.'
+    ]);
+    exit;
 }
 
 // -----------------------------------------------------------------------------
@@ -531,7 +552,12 @@ if ($smtpHost !== '') {
     );
 }
 
-// Update database lead email status if database is connected
+// Log server-side error if notification email fails
+if (!$emailResult['success']) {
+    error_log("[SimranShri Email Error] Lead #" . $leadId . " notification failed: " . ($emailResult['error'] ?? 'Unknown error'));
+}
+
+// Update database lead email status
 if ($pdo && $leadId) {
     try {
         $updateSql = "UPDATE contact_submissions SET email_status = :status, email_error = :error WHERE id = :id";

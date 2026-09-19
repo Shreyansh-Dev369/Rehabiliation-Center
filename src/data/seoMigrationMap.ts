@@ -1,4 +1,4 @@
-﻿export type SeoMigrationStatus = 'redirect' | 'review';
+export type SeoMigrationStatus = 'redirect' | 'review';
 
 export type SeoMigrationEntry = {
   oldPath: string;
@@ -11,7 +11,7 @@ export type SeoMigrationEntry = {
 };
 
 const oldDomain = 'https://simranshri.com';
-const newDomain = 'https://simranshri.in';
+const newDomain = 'https://simranshrirehab.com';
 
 const entries: Array<Omit<SeoMigrationEntry, 'oldUrl' | 'newUrl'>> = [
   { oldPath: '/', newPath: '/', status: 'redirect', notes: 'Old homepage redirects to new primary homepage.', targetExists: true },
