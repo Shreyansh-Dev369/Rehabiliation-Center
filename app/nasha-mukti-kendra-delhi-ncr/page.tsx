@@ -10,30 +10,21 @@ import { BreadcrumbSchema, FAQSchema, MedicalServiceSchema } from '@/components/
 import { SITE, telLink, waLink } from '@/lib/site';
 
 const PAGE_URL = '/nasha-mukti-kendra-delhi-ncr';
-const PAGE_TITLE = 'Nasha Mukti Kendra in Delhi NCR | SimranShri Noida Rehab';
-const PAGE_DESCRIPTION =
- 'Government approved nasha mukti kendra serving Delhi NCR from Noida. withdrawal monitoring, alcohol and drug addiction treatment, family therapy, pickup, and continued aftercare.';
+const PAGE_TITLE = "Best Nasha Mukti Kendra in NCR & Delhi | Simranshri Rehab Centre";
+const PAGE_DESCRIPTION = "Looking for a top Nasha Mukti Kendra in Delhi NCR? Simranshri Rehabilitation Centre provides personalized addiction recovery, counseling, & detox services.";
 
 export const metadata: Metadata = {
- title: PAGE_TITLE,
- description: PAGE_DESCRIPTION,
- keywords: [
- 'nasha mukti kendra delhi ncr',
- 'nasha mukti kendra in delhi',
- 'nasha mukti kendra noida',
- 'de addiction centre delhi ncr',
- 'alcohol rehab delhi ncr',
- 'drug rehab delhi ncr',
- 'Government approved nasha mukti kendra',
- ],
- alternates: { canonical: `${SITE.url}${PAGE_URL}` },
- openGraph: {
- title: PAGE_TITLE,
- description: PAGE_DESCRIPTION,
- url: `${SITE.url}${PAGE_URL}`,
- type: 'website',
- images: [{ url: '/simranshri/Entrance.png', alt: 'SimranShri nasha mukti kendra in Noida serving Delhi NCR' }],
- },
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
+  keywords: ["Nasha Mukti Kendra", "Nasha Mukti Kendra in Delhi Ncr", "Nasha Mukti Kendra in Ncr"],
+  alternates: { canonical: `${SITE.url}${PAGE_URL}` },
+  openGraph: {
+    title: "Simranshri Rehabilitation Centre | Top Nasha Mukti Kendra in Delhi NCR",
+    description: "Discover hope and holistic healing at Simranshri Rehabilitation Centre, the leading Nasha Mukti Kendra serving Delhi and the NCR region.",
+    url: `${SITE.url}${PAGE_URL}`,
+    type: 'website',
+    images: [{ url: '/simranshri/Entrance.png', alt: 'SimranShri nasha mukti kendra in Noida serving Delhi NCR' }],
+  },
 };
 
 const breadcrumbs = [

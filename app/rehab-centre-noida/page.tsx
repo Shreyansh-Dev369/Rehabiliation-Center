@@ -10,14 +10,19 @@ import { FAQSchema, BreadcrumbSchema } from '@/components/SchemaOrg';
 import { SITE, telLink, waLink } from '@/lib/site';
 
 const PAGE_URL = '/rehab-centre-noida';
-const PAGE_TITLE = 'Rehabilitation Centre in Noida | Alcohol & Drug Rehab | SimranShri';
-const PAGE_DESCRIPTION =
- 'SimranShri is a Government approved rehabilitation centre in Noida, Sector 92. Alcohol and drug addiction treatment, withdrawal monitoring, family therapy. 24/7 admissions across Delhi NCR.';
+const PAGE_TITLE = "Best Rehab Centre in Noida | Simranshri Rehabilitation Centre";
+const PAGE_DESCRIPTION = "Looking for the best rehab centre in Noida? Simranshri Rehabilitation Centre offers expert drug and alcohol rehab programs for long-term recovery. Call today.";
 
 export const metadata: Metadata = {
- title: PAGE_TITLE,
- description: PAGE_DESCRIPTION,
- alternates: { canonical: `${SITE.url}${PAGE_URL}` },
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
+  keywords: ["Rehab Centre in Noida", "Best Rehab Centre Noida", "Drug Rehab Centre Noida", "Alcohol Rehab Centre Noida"],
+  alternates: { canonical: `${SITE.url}${PAGE_URL}` },
+  openGraph: {
+    title: "Top Drug & Alcohol Rehab Centre in Noida | Simranshri",
+    description: "Reclaim your life with Noida's trusted rehabilitation centre. Specialized treatment for drug and alcohol addiction at Simranshri Rehabilitation Centre.",
+    url: `${SITE.url}${PAGE_URL}`,
+  },
 };
 
 const localAreas = [

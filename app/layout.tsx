@@ -8,7 +8,7 @@ import { Footer } from '@/components/Footer';
 import { OrganizationSchema } from '@/components/SchemaOrg';
 import { MobileStickyCTA } from '@/components/MobileStickyCTA';
 
-const GTM_ID = 'GTM-TZHV77MV';
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || 'GTM-W5WM4KG5';
 const GA4_ID = process.env.NEXT_PUBLIC_GA_ID || 'G-ME0DYXG7KG';
 const CLARITY_ID = 'wx1smrwm4r';
 
@@ -85,17 +85,17 @@ export default function RootLayout({
       className={`${fraunces.variable} ${inter.variable} ${jetbrains.variable}`}
     >
       <head>
-        {/* Google Search Console Verification */}
-        <meta
-          name="google-site-verification"
-          content="8jlnGXx2H7BBqy-kChme-NBUb_0wbDH4wFvupM-8wI0"
-        />
-
         {/* Google Tag Manager — inline so server-rendered HTML contains the snippet */}
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`,
           }}
+        />
+
+        {/* Google Search Console Verification */}
+        <meta
+          name="google-site-verification"
+          content="8jlnGXx2H7BBqy-kChme-NBUb_0wbDH4wFvupM-8wI0"
         />
 
         {/* Google tag (gtag.js) — GA4 */}

@@ -1,4 +1,8 @@
 import type { BlogArticle } from './types';
+import { article as alcoholAddictionTreatmentNoida } from './articles/alcohol-addiction-treatment-noida';
+import { article as tobaccoAddictionTreatmentNoida } from './articles/tobacco-addiction-treatment-noida';
+import { article as howToChooseTrustedRehab } from './articles/how-to-choose-trusted-rehab-centre-in-noida';
+import { article as drugAddictionTreatment } from './articles/drug-addiction-treatment';
 import { article as howToTalk } from './articles/how-to-talk-to-family-member-about-addiction';
 import { article as nashaMuktiVsPrivate } from './articles/nasha-mukti-kendra-vs-private-rehab';
 import { article as whatHappensAlcoholDetox } from './articles/what-happens-during-alcohol-detox';
@@ -24,42 +28,48 @@ import { getBlogImage } from './image-map';
 
 // Registry of all fully-written blog articles.
 // Each article is imported and keyed by slug. Adding a new article is a
-// two-step edit: create the file under./articles/, then register it here.
+// two-step edit: create the file under ./articles/, then register it here.
 const rawArticles: BlogArticle[] = [
- howToTalk,
- nashaMuktiVsPrivate,
- whatHappensAlcoholDetox,
- twelveStepIndian,
- relapseNotFailure,
- heroinSmack,
- signsAlcoholFamily,
- familyTherapyWorks,
- prescriptionDrug,
- dayInRehab,
- packForRehab,
- aftercare12Months,
- cbtExplained,
- cocaineIndia,
- chooseRehab,
- coOccurring,
- intervention,
- withdrawalGuide,
- audVsAlcoholism,
- costTransparent,...may2026Articles,
+  alcoholAddictionTreatmentNoida,
+  tobaccoAddictionTreatmentNoida,
+  howToChooseTrustedRehab,
+  drugAddictionTreatment,
+  howToTalk,
+  nashaMuktiVsPrivate,
+  whatHappensAlcoholDetox,
+  twelveStepIndian,
+  relapseNotFailure,
+  heroinSmack,
+  signsAlcoholFamily,
+  familyTherapyWorks,
+  prescriptionDrug,
+  dayInRehab,
+  packForRehab,
+  aftercare12Months,
+  cbtExplained,
+  cocaineIndia,
+  chooseRehab,
+  coOccurring,
+  intervention,
+  withdrawalGuide,
+  audVsAlcoholism,
+  costTransparent,
+  ...may2026Articles,
 ];
 
-const articles: BlogArticle[] = rawArticles.map((article) => ({...article,
- image: getBlogImage(article.slug, article.image),
+const articles: BlogArticle[] = rawArticles.map((article) => ({
+  ...article,
+  image: getBlogImage(article.slug, article.image),
 }));
 
 export const articleRegistry: Record<string, BlogArticle> = Object.fromEntries(
- articles.map((a) => [a.slug, a]),
+  articles.map((a) => [a.slug, a]),
 );
 
 export function getArticle(slug: string): BlogArticle | null {
- return articleRegistry[slug] ?? null;
+  return articleRegistry[slug] ?? null;
 }
 
 export function getAllArticleSlugs(): string[] {
- return Object.keys(articleRegistry);
+  return Object.keys(articleRegistry);
 }

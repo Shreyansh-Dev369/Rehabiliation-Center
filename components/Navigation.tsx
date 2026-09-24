@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useState, useEffect } from 'react';
 import { telLink } from '@/lib/site';
 import { trackPhoneClick } from '@/lib/analytics';
+import { cn } from '@/lib/utils';
 import { Phone, Menu, X } from 'lucide-react';
 import {
  NavigationMenu,
@@ -155,7 +156,7 @@ export function Navigation() {
  ? 'bg-white/85 backdrop-blur-xl shadow-[0_2px_16px_rgba(17,17,17,0.06)]': 'bg-white/70 backdrop-blur-sm'
  }`}
  >
- <div className="max-w-container mx-auto px-5 md:px-6 h-16 md:h-[72px] flex items-center justify-between gap-3 md:gap-4">
+ <div className="max-w-[1360px] mx-auto px-4 md:px-6 h-16 md:h-[72px] flex items-center justify-between gap-3 md:gap-4">
  <Link
  href="/"
  aria-label="SimranShri Rehabilitation Centre — home"
@@ -178,8 +179,7 @@ export function Navigation() {
  <NavigationMenuLink
  render={<Link href="/" className={navigationMenuTriggerStyle()} />}
  >
- Home
- </NavigationMenuLink>
+ <span className="relative py-1 font-semibold text-ink">Home<span className="absolute -bottom-1 left-0 right-0 h-[2.5px] bg-[#c84e85] rounded-full" /></span></NavigationMenuLink>
  </NavigationMenuItem>
 
  <NavigationMenuItem>

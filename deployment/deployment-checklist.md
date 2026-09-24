@@ -68,7 +68,7 @@
 ---
 
 ## J. ANALYTICS
-- [x] `AUTOMATED / CODE WORK`: Maintain GTM container `GTM-TZHV77MV` and GA4 integration in `app/layout.tsx`. *(Status: PASS)*
+- [x] `AUTOMATED / CODE WORK`: Maintain GTM container `GTM-W5WM4KG5` and GA4 integration in `app/layout.tsx`. *(Status: PASS)*
 - [x] `AUTOMATED / CODE WORK`: Preserve `lead_form_success`, `phone_click`, `whatsapp_click` dataLayer events in `lib/analytics.ts`. *(Status: PASS)*
 
 ---

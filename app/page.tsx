@@ -22,7 +22,9 @@ import {
  IconClock,
  IconRecycle,
 } from '@/components/SketchIcons';
-import { PulseFitHero } from '@/components/ui/pulse-fit-hero';
+import { CinematicRecoveryHero } from '@/components/ui/cinematic-recovery-hero';
+import { TreatmentProgramsCarousel } from '@/components/ui/treatment-programs-carousel';
+import { FloatingAmbientParticles } from '@/components/ui/floating-ambient-particles';
 import { PulseSection, FadeIn, PillTag } from '@/components/ui/pulse-section';
 import { PulseCard } from '@/components/ui/pulse-card';
 import { ScrollingTestimonials } from '@/components/ui/scrolling-testimonials';
@@ -73,10 +75,15 @@ const heroPrograms = [
 ];
 
 export const metadata: Metadata = {
- title: 'SimranShri Rehabilitation Centre Noida | Alcohol & Drug Addiction Treatment Delhi NCR',
- description:
- 'Government approved counselling focused rehabilitation centre in Noida for alcohol and drug de-addiction, family counselling, withdrawal monitoring, and structured recovery support across Delhi NCR. 24/7 confidential admissions: +91 99580 24680.',
- alternates: { canonical: 'https://simranshrirehab.com' },
+  title: "Best Rehab Centre & Nasha Mukti Kendra in Delhi & Noida",
+  description: "Top-rated Alcohol De Addiction Centre & Rehab Centre in Delhi and Noida. Comprehensive Nasha Mukti Kendra offering personalized, 24/7 expert care for lasting recovery.",
+  keywords: ["Rehab Centre", "Alcohol De Addiction Centre", "Nasha Mukti Kendra", "Rehab Centre in Noida", "Rehab Centre in Delhi"],
+  alternates: { canonical: 'https://simranshrirehab.com' },
+  openGraph: {
+    title: "Trusted Rehab Centre & Nasha Mukti Kendra in Delhi & Noida",
+    description: "Reclaim your life with our leading Alcohol De Addiction Centre in Delhi & Noida. Proven treatment plans, expert doctors, and compassionate 24/7 care.",
+    url: 'https://simranshrirehab.com',
+  },
 };
 
 const programs = [
@@ -273,27 +280,13 @@ type TrustStackStyle = CSSProperties & Record<'--closed-x' | '--closed-y' | '--c
 export default function HomePage() {
  return (
  <>
- <FAQSchema questions={faqs} />
+       <FAQSchema questions={faqs} />
 
- {/* HERO - PulseFit pattern with SimranShri copy and treatment program cards */}
- <PulseFitHero
- hideHeader
- title="Recovery begins with one confidential call."
- subtitle="Government approved alcohol and drug de-addiction treatment across Noida and Delhi NCR. Private, compassionate, and clinically structured at every step."
- primaryAction={{ label: 'Call Admissions', href: telLink }}
- secondaryAction={{ label: 'WhatsApp Now', href: waLink() }}
- disclaimer="*Confidential · No pressure · Available 24 hours"
- socialProof={{
- avatars: [
- 'https://i.pravatar.cc/150?img=12',
- 'https://i.pravatar.cc/150?img=32',
- 'https://i.pravatar.cc/150?img=47',
- 'https://i.pravatar.cc/150?img=68',
- ],
- text: 'more than 2,000 families across North India',
- }}
- programs={heroPrograms}
- />
+ {/* HERO - Bespoke Cinematic Recovery Hero matching reference design */}
+      <CinematicRecoveryHero />
+
+      {/* CLINICAL TREATMENT PROGRAMS CAROUSEL (Image 1 requested by user) */}
+      <TreatmentProgramsCarousel programs={heroPrograms} />
 
 
  {/* ADMISSIONS - vertical left-sticky timeline */}

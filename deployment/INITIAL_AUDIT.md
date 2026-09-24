@@ -96,7 +96,7 @@
   - GA4 ID configured via `NEXT_PUBLIC_GA_ID` in `app/layout.tsx` (default fallback: `G-ME0DYXG7KG`).
   - Custom dataLayer tracking in `lib/analytics.ts` (`lead_form_success`, `phone_click`, `whatsapp_click`).
 - **Google Tag Manager (GTM):**
-  - GTM Container `GTM-TZHV77MV` hardcoded in `app/layout.tsx` head and noscript iframe.
+  - GTM Container `GTM-W5WM4KG5` hardcoded in `app/layout.tsx` head and noscript iframe.
 - **Google Search Console (GSC):**
   - Meta verification tag in `app/layout.tsx` (`content="8jlnGXx2H7BBqy-kChme-NBUb_0wbDH4wFvupM-8wI0"`).
 

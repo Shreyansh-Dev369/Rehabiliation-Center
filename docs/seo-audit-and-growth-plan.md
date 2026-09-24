@@ -1,4 +1,4 @@
-﻿# SimranShri.in SEO Audit and 30-Day Growth Plan
+# SimranShri.in SEO Audit and 30-Day Growth Plan
 
 Date: 2026-05-16
 
@@ -26,7 +26,7 @@ Make `https://simranshri.in` the canonical domain, submit a complete sitemap, tr
 - Trailing slash: live `/about/` redirects to `/about`
 - HTTP to HTTPS: live `http://simranshri.in` redirects to HTTPS
 - GA4: present as `G-ME0DYXG7KG`
-- GTM: present as `GTM-TZHV77MV`
+- GTM: present as `GTM-W5WM4KG5`
 - Conversion tracking: GTM exists, but confirm call, WhatsApp, and form-submit conversion events in GA4/GSC after deployment
 
 ## Content Gap From.com Sitemap
