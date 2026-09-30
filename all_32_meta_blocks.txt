@@ -1,0 +1,309 @@
+=== [01] Row 02: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\page.tsx ===
+export const metadata: Metadata = {
+ title: 'SimranShri Rehabilitation Centre Noida | Alcohol & Drug Addiction Treatment Delhi NCR',
+ description:
+ 'Government approved counselling focused rehabilitation centre in Noida for alcohol and drug de-addiction, family counselling, withdrawal monitoring, and structured recovery support across Delhi NCR. 24/7 confidential admissions: +91 99580 24680.',
+ alternates: { canonical: 'https://simranshrirehab.com' },
+};
+
+=== [02] Row 07: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\alcohol-addiction-treatment\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [03] Row 11: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\drug-addiction-treatment\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [04] Row 14: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\detox-program-india\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [05] Row 17: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\withdrawal-management\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [06] Row 20: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\de-addiction-counselling\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [07] Row 22: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\inpatient-rehabilitation\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [08] Row 24: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\nasha-mukti-kendra-delhi-ncr\page.tsx ===
+export const metadata: Metadata = {
+ title: PAGE_TITLE,
+ description: PAGE_DESCRIPTION,
+ keywords: [
+ 'nasha mukti kendra delhi ncr',
+ 'nasha mukti kendra in delhi',
+ 'nasha mukti kendra noida',
+ 'de addiction centre delhi ncr',
+ 'alcohol rehab delhi ncr',
+ 'drug rehab delhi ncr',
+ 'Government approved nasha mukti kendra',
+ ],
+ alternates: { canonical: `${SITE.url}${PAGE_URL}` },
+ openGraph: {
+ title: PAGE_TITLE,
+ description: PAGE_DESCRIPTION,
+ url: `${SITE.url}${PAGE_URL}`,
+ type: 'website',
+ images: [{ url: '/simranshri/Entrance.png', alt: 'SimranShri nasha mukti kendra in Noida serving Delhi NCR' }],
+ },
+};
+
+=== [09] Row 27: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\family-therapy-addiction-india\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [10] Row 30: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\relapse-prevention-aftercare-india\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [11] Row 32: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-noida\page.tsx ===
+export const metadata: Metadata = {
+ title: PAGE_TITLE,
+ description: PAGE_DESCRIPTION,
+ alternates: { canonical: `${SITE.url}${PAGE_URL}` },
+};
+
+=== [12] Row 36: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-delhi\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [13] Row 38: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\alcohol-withdrawal\page.tsx ===
+export const metadata: Metadata = {
+ title: pillar.title,
+ description: pillar.metaDescription,
+ keywords: pillar.keywords,
+ alternates: { canonical: `${SITE.url}/${pillar.slug}` },
+ openGraph: {
+ title: pillar.title,
+ description: pillar.metaDescription,
+ url: `${SITE.url}/${pillar.slug}`,
+ type: 'article',
+ images: [{ url: pillar.hero.image, alt: pillar.hero.imageAlt }],
+ },
+ twitter: {
+ card: 'summary_large_image',
+ title: pillar.title,
+ description: pillar.metaDescription,
+ images: [pillar.hero.image],
+ },
+};
+
+=== [14] Row 40: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\drug-withdrawal\page.tsx ===
+export const metadata: Metadata = {
+ title: pillar.title,
+ description: pillar.metaDescription,
+ keywords: pillar.keywords,
+ alternates: { canonical: `${SITE.url}/${pillar.slug}` },
+ openGraph: {
+ title: pillar.title,
+ description: pillar.metaDescription,
+ url: `${SITE.url}/${pillar.slug}`,
+ type: 'article',
+ images: [{ url: pillar.hero.image, alt: pillar.hero.imageAlt }],
+ },
+ twitter: {
+ card: 'summary_large_image',
+ title: pillar.title,
+ description: pillar.metaDescription,
+ images: [pillar.hero.image],
+ },
+};
+
+=== [15] Row 43: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\detox-process\page.tsx ===
+export const metadata: Metadata = {
+ title: pillar.title,
+ description: pillar.metaDescription,
+ keywords: pillar.keywords,
+ alternates: { canonical: `${SITE.url}/${pillar.slug}` },
+ openGraph: {
+ title: pillar.title,
+ description: pillar.metaDescription,
+ url: `${SITE.url}/${pillar.slug}`,
+ type: 'article',
+ images: [{ url: pillar.hero.image, alt: pillar.hero.imageAlt }],
+ },
+ twitter: {
+ card: 'summary_large_image',
+ title: pillar.title,
+ description: pillar.metaDescription,
+ images: [pillar.hero.image],
+ },
+};
+
+=== [16] Row 46: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\heroin-smack-addiction-treatment\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [17] Row 49: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\opioid-addiction-treatment\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [18] Row 52: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\cocaine-addiction-treatment\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [19] Row 55: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\prescription-drug-addiction\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [20] Row 58: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\poly-substance-addiction\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [21] Row 60: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\tobacco-addiction-treatment\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [22] Row 61: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\nasha-mukti-kendra-noida\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [23] Row 64: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\12-step-program\page.tsx ===
+export const metadata: Metadata = {
+ title: service.title,
+ description: service.metaDescription,
+ keywords: service.keywords,
+ alternates: { canonical: `${SITE.url}/${service.slug}` },
+};
+
+=== [24] Row 65: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-ghaziabad\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [25] Row 67: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-faridabad\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [26] Row 69: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-gurugram\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [27] Row 71: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-agra\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [28] Row 73: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-chandigarh\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [29] Row 75: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-meerut\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [30] Row 77: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-lucknow\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [31] Row 79: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-jaipur\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+
+=== [32] Row 81: C:\Users\LENOVO\Downloads\Rehabiliation-Center-main\Rehabiliation-Center-main\app\rehab-centre-kanpur\page.tsx ===
+export const metadata: Metadata = {
+ title: location.title,
+ description: location.metaDescription,
+ keywords: location.keywords,
+ alternates: { canonical: `${SITE.url}/${location.slug}` },
+};
+

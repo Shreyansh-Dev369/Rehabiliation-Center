@@ -1,0 +1,913 @@
+{
+  "Metas": [
+    {
+      "row": 1,
+      "cols": {
+        "A": "URL",
+        "B": "Keywords ",
+        "C": "Meta Title ",
+        "D": "Meta Description ",
+        "E": "OG Title ",
+        "F": "OG Description "
+      }
+    },
+    {
+      "row": 2,
+      "cols": {
+        "A": "https://simranshrirehab.com/",
+        "B": "Rehab Centre ",
+        "C": "Best Rehab Centre & Nasha Mukti Kendra in Delhi & Noida",
+        "D": "Top-rated Alcohol De Addiction Centre & Rehab Centre in Delhi and Noida. Comprehensive Nasha Mukti Kendra offering personalized, 24/7 expert care for lasting recovery.",
+        "E": "Trusted Rehab Centre & Nasha Mukti Kendra in Delhi & Noida",
+        "F": "Reclaim your life with our leading Alcohol De Addiction Centre in Delhi & Noida. Proven treatment plans, expert doctors, and compassionate 24/7 care."
+      }
+    },
+    {
+      "row": 3,
+      "cols": {
+        "A": "",
+        "B": "Alcohol De Addiction Centre",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 4,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 5,
+      "cols": {
+        "A": "",
+        "B": "Rehab Centre in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 6,
+      "cols": {
+        "A": "",
+        "B": "Rehab Centre in Delhi",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 7,
+      "cols": {
+        "A": "https://simranshrirehab.com/alcohol-addiction-treatment/",
+        "B": "Alcohol Addiction Treatment",
+        "C": "Alcohol Addiction Centre in Noida | Simranshri Rehabilitation Centre",
+        "D": "Looking for trusted alcohol addiction treatment? Our top alcohol rehab centre in Noida provides expert rehabilitation treatment and personalized recovery plans.",
+        "E": "Alcohol Addiction Centre in Noida | Simranshri Rehabilitation Centre",
+        "F": "Looking for trusted alcohol addiction treatment? Our top alcohol rehab centre in Noida provides expert rehabilitation treatment and personalized recovery plans."
+      }
+    },
+    {
+      "row": 8,
+      "cols": {
+        "A": "",
+        "B": "Alcohol Addiction Centre in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 9,
+      "cols": {
+        "A": "",
+        "B": "Alcohol Rehabilitation Treatment in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 10,
+      "cols": {
+        "A": "",
+        "B": "Alcohol Rehab Centre in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 11,
+      "cols": {
+        "A": "https://simranshrirehab.com/drug-addiction-treatment/",
+        "B": "Drug Addiction Treatment ",
+        "C": "Drug Addiction Treatment in Delhi & Noida | Simranshri",
+        "D": "Get expert drug addiction treatment in Delhi & Noida at Simranshri Rehabilitation Centre. Our trusted drug addiction centre offers compassionate, holistic care.",
+        "E": "Drug Addiction Treatment in Delhi & Noida | Simranshri Rehab",
+        "F": "Seeking recovery? Simranshri Rehabilitation Centre provides comprehensive drug addiction treatment in Delhi & Noida with 24/7 care and personalized therapy."
+      }
+    },
+    {
+      "row": 12,
+      "cols": {
+        "A": "",
+        "B": "Drug Addiction Centre in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 13,
+      "cols": {
+        "A": "",
+        "B": "Drug Addiction Treatment in Delhi ",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 14,
+      "cols": {
+        "A": "https://simranshrirehab.com/detox-program-india/",
+        "B": "Detox Program in India",
+        "C": "Detox Program in India | Simranshri Rehabilitation Centre",
+        "D": "Looking for an alcohol & drug detox centre in Noida? Simranshri Rehabilitation Centre offers a leading detox program in India for a safe, medical recovery.",
+        "E": "Leading Drug & Alcohol Detox Centre in Noida | Simranshri",
+        "F": "Start your recovery with a trusted detox program in India. Simranshri Rehabilitation Centre provides compassionate, expert-led alcohol & drug detox in Noida."
+      }
+    },
+    {
+      "row": 15,
+      "cols": {
+        "A": "",
+        "B": "Drug Detox Centre in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 16,
+      "cols": {
+        "A": "",
+        "B": "Alcohol Detox Program in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 17,
+      "cols": {
+        "A": "https://simranshrirehab.com/withdrawal-management/",
+        "B": "withdrawal management services",
+        "C": "Withdrawal Management Services in Noida | Simranshri",
+        "D": "Looking for expert withdrawal management in Noida? Simranshri Rehabilitation Centre offers safe, compassionate addiction withdrawal treatment. Start recovery today!",
+        "E": "Expert Withdrawal Management Services in Noida | Simranshri",
+        "F": "Overcome addiction safely with professional withdrawal management services at Simranshri Rehabilitation Centre in Noida. Compassionate, 24/7 care."
+      }
+    },
+    {
+      "row": 18,
+      "cols": {
+        "A": "",
+        "B": "Withdrawal Management in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 19,
+      "cols": {
+        "A": "",
+        "B": "Addiction Withdrawal Treatment",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 20,
+      "cols": {
+        "A": "https://simranshrirehab.com/de-addiction-counselling/",
+        "B": "De addiction counselling course",
+        "C": "De-Addiction Counselling Course | Simranshri Centre",
+        "D": "Enroll in a top De-Addiction Counselling Course at Simranshri Rehabilitation Centre. Expert De Addiction Counselling in Noida to help transform lives today.",
+        "E": "De-Addiction Counselling Course | Simranshri Centre",
+        "F": "Enroll in a top De-Addiction Counselling Course at Simranshri Rehabilitation Centre. Expert De Addiction Counselling in Noida to help transform lives today."
+      }
+    },
+    {
+      "row": 21,
+      "cols": {
+        "A": "",
+        "B": "De Addiction Counselling in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 22,
+      "cols": {
+        "A": "https://simranshrirehab.com/inpatient-rehabilitation/",
+        "B": "Inpatient Addiction Treatment",
+        "C": "Inpatient Addiction Treatment | Simranshri Rehab Noida",
+        "D": "Looking for top inpatient addiction treatment? Simranshri Rehabilitation Centre offers expert, 24/7 care as a leading inpatient rehab centre in Noida. Call today!",
+        "E": "Inpatient Rehab Centre in Noida | Simranshri Rehabilitation Centre",
+        "F": "Transform your life with expert inpatient addiction treatment at Simranshri Rehabilitation Centre in Noida. Comprehensive, compassionate 24/7 recovery care."
+      }
+    },
+    {
+      "row": 23,
+      "cols": {
+        "A": "",
+        "B": "Inpatient Rehab Centre in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 24,
+      "cols": {
+        "A": "https://simranshrirehab.com/nasha-mukti-kendra-delhi-ncr/",
+        "B": "Nasha Mukti Kendra ",
+        "C": "Best Nasha Mukti Kendra in NCR & Delhi | Simranshri Rehab Centre",
+        "D": "Looking for a top Nasha Mukti Kendra in Delhi NCR? Simranshri Rehabilitation Centre provides personalized addiction recovery, counseling, & detox services.",
+        "E": "Simranshri Rehabilitation Centre | Top Nasha Mukti Kendra in Delhi NCR",
+        "F": "Discover hope and holistic healing at Simranshri Rehabilitation Centre, the leading Nasha Mukti Kendra serving Delhi and the NCR region."
+      }
+    },
+    {
+      "row": 25,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Delhi Ncr",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 26,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Ncr",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 27,
+      "cols": {
+        "A": "https://simranshrirehab.com/family-therapy-addiction-india/",
+        "B": "Family Therapy for Addiction",
+        "C": "Family Therapy for Addiction | Simranshri Rehabilitation",
+        "D": "Looking for expert family therapy in Noida? Simranshri Rehabilitation Centre offers specialized family therapy in addiction treatment to heal relationships today.",
+        "E": "Family Therapy for Addiction | Simranshri Rehabilitation Centre",
+        "F": "Discover expert family therapy for addiction at Simranshri Rehabilitation Centre in Noida. Restore trust, rebuild bonds, and support long-term recovery together."
+      }
+    },
+    {
+      "row": 28,
+      "cols": {
+        "A": "",
+        "B": "Family Therapy in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 29,
+      "cols": {
+        "A": "",
+        "B": "Family Therapy in addiction treatment",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 30,
+      "cols": {
+        "A": "https://simranshrirehab.com/relapse-prevention-aftercare-india/",
+        "B": "Relapse Prevention for Addiction",
+        "C": "Relapse Prevention Rehabilitation Centres in Noida | Simranshri",
+        "D": "Leading relapse prevention for addiction at Simranshri Rehabilitation Centre in Noida. Get expert counselling, 24/7 care & structured aftercare support. Call today!",
+        "E": "Relapse Prevention Rehab Centre Noida | Simranshri",
+        "F": "Break the cycle of addiction with expert relapse prevention programs at Simranshri Rehabilitation Centre in Noida. Contact us for 24/7 compassionate care."
+      }
+    },
+    {
+      "row": 31,
+      "cols": {
+        "A": "",
+        "B": "Relapse Prevention Rehabilitation Centres in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 32,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-noida/",
+        "B": "Rehab Centre in Noida",
+        "C": "Best Rehab Centre in Noida | Simranshri Rehabilitation Centre",
+        "D": "Looking for the best rehab centre in Noida? Simranshri Rehabilitation Centre offers expert drug and alcohol rehab programs for long-term recovery. Call today.",
+        "E": "Top Drug & Alcohol Rehab Centre in Noida | Simranshri",
+        "F": "Reclaim your life with Noida's trusted rehabilitation centre. Specialized treatment for drug and alcohol addiction at Simranshri Rehabilitation Centre."
+      }
+    },
+    {
+      "row": 33,
+      "cols": {
+        "A": "",
+        "B": "Best Rehab Centre Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 34,
+      "cols": {
+        "A": "",
+        "B": "Drug Rehab Centre Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 35,
+      "cols": {
+        "A": "",
+        "B": "Alcohol Rehab Centre Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 36,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-delhi/",
+        "B": "Rehab Centre in Delhi",
+        "C": "Best Drug Rehab Centre in Delhi | Simranshri Rehabilitation Centre",
+        "D": "Looking for a trusted Rehab Centre in Delhi? Simranshri Rehabilitation Centre provides expert drug addiction recovery, therapy, and 24/7 care. Call us today!",
+        "E": "Best Drug Rehab Centre in Delhi | Simranshri Rehabilitation",
+        "F": "Begin your path to recovery with Simranshri Rehabilitation Centre—Delhi's trusted drug rehab facility offering personalized treatments and professional care."
+      }
+    },
+    {
+      "row": 37,
+      "cols": {
+        "A": "",
+        "B": "Drug Rehab Centre in Delhi",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 38,
+      "cols": {
+        "A": "https://simranshrirehab.com/alcohol-withdrawal/",
+        "B": "Alcohol Withdrawal Treatment in Noida ",
+        "C": "Alcohol Withdrawal Treatment in Noida | Simranshri",
+        "D": "Looking for an Alcohol Withdrawal Centre? Simranshri Rehabilitation Centre offers expert, compassionate Alcohol Withdrawal Treatment in Noida. Call us today!",
+        "E": "Expert Alcohol Withdrawal Treatment in Noida | Simranshri",
+        "F": "Overcome addiction with expert care at Simranshri Rehabilitation Centre, a leading Alcohol Withdrawal Centre offering treatment in Noida. Begin healing today."
+      }
+    },
+    {
+      "row": 39,
+      "cols": {
+        "A": "",
+        "B": "Alcohol Withdrawal Centre",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 40,
+      "cols": {
+        "A": "https://simranshrirehab.com/drug-withdrawal/",
+        "B": "Drug Withdrawal Treatment",
+        "C": "Drug Detox & Withdrawal Treatment | Simranshri Rehab Noida",
+        "D": "Looking for trusted drug detox treatment in Noida? Simranshri Rehabilitation Centre offers expert drug withdrawal treatment in a safe, supportive recovery environment.",
+        "E": "Best Drug Detox Centre in Noida | Simranshri Rehabilitation",
+        "F": "Start your recovery with expert drug detox and withdrawal treatment in Noida at Simranshri Rehabilitation Centre. Reach out for 24/7 safe and compassionate care today."
+      }
+    },
+    {
+      "row": 41,
+      "cols": {
+        "A": "",
+        "B": "Drug Detox Centre",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 42,
+      "cols": {
+        "A": "",
+        "B": "Drug Detox Treatment in noida ",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 43,
+      "cols": {
+        "A": "https://simranshrirehab.com/detox-process/",
+        "B": "Alochol Detox Process",
+        "C": "Alcohol & Drug Detox Process in Noida | Simranshri",
+        "D": "Explore the safe alcohol & drug detox treatment at Simranshri Rehabilitation Centre, Noida. Medical care, expert guidance, and personalized recovery plans.",
+        "E": "Expert Alcohol & Drug Detox Process in Noida | Simranshri",
+        "F": "Start your recovery journey with medically supervised alcohol and drug detox treatment at Simranshri Rehabilitation Centre in Noida. Contact us today."
+      }
+    },
+    {
+      "row": 44,
+      "cols": {
+        "A": "",
+        "B": "Drug Detox Treatment",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 45,
+      "cols": {
+        "A": "",
+        "B": "Detox Process in Noida ",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 46,
+      "cols": {
+        "A": "https://simranshrirehab.com/heroin-smack-addiction-treatment/",
+        "B": "Heroin De Addiction Centre",
+        "C": "Heroin De Addiction Centre Noida | Simranshri Rehab",
+        "D": "Looking for a trusted Heroin De Addiction Centre? Simranshri Rehabilitation Centre offers expert heroin addiction treatment in Noida. Start your recovery today.",
+        "E": "Heroin De Addiction Centre in Noida | Simranshri Rehabilitation Centre",
+        "F": "Break free from heroin addiction with compassionate, evidence-based treatment at Simranshri Rehabilitation Centre in Noida. Confidential and expert care."
+      }
+    },
+    {
+      "row": 47,
+      "cols": {
+        "A": "",
+        "B": "Heroin Addiction Treatment in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 48,
+      "cols": {
+        "A": "",
+        "B": "Heroin Rehab Centre",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 49,
+      "cols": {
+        "A": "https://simranshrirehab.com/opioid-addiction-treatment/",
+        "B": "Opioid Addiction Treatment",
+        "C": "Opioid Addiction Treatment in Noida | Simranshri Recovery",
+        "D": "Overcome addiction at Simranshri Rehabilitation Centre. Premier Opioid Recovery Centre in Noida offering personalized Opioid Addiction Treatment. Start healing today.",
+        "E": "Opioid Addiction Treatment & Recovery Centre in Noida | Simranshri",
+        "F": "Reclaim your life with compassionate Opioid Addiction Treatment at Simranshri Rehabilitation Centre—a trusted Opioid Recovery Centre in Noida. Contact us for help."
+      }
+    },
+    {
+      "row": 50,
+      "cols": {
+        "A": "",
+        "B": "Opioid Recovery Centre in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 51,
+      "cols": {
+        "A": "",
+        "B": "Opioid Addiction Treatment in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 52,
+      "cols": {
+        "A": "https://simranshrirehab.com/cocaine-addiction-treatment/",
+        "B": "Cocaine Addiction Treatment ",
+        "C": "Cocaine Rehab Centre in Noida | Simranshri Rehab",
+        "D": "Seek expert cocaine addiction treatment in Noida at Simranshri Rehabilitation Centre. Get personalized care, therapy, and recovery support. Call today.",
+        "E": "Premier Cocaine Rehab Centre in Noida | Simranshri Rehabilitation Centre",
+        "F": "Break free from addiction with professional Cocaine Addiction Treatment in Noida. Simranshri Rehabilitation Centre offers compassionate, 24/7 expert care."
+      }
+    },
+    {
+      "row": 53,
+      "cols": {
+        "A": "",
+        "B": "Cocaine Rehab Centre in Noida ",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 54,
+      "cols": {
+        "A": "",
+        "B": "Cocaine Addiction Treatment in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 55,
+      "cols": {
+        "A": "https://simranshrirehab.com/prescription-drug-addiction/",
+        "B": "Prescription Drug Addiction Treatment",
+        "C": "Prescription Drug De Addiction in Noida | Simranshri Rehab Centre",
+        "D": "Trusted prescription drug addiction treatment & abuse treatment at Simranshri Rehabilitation Centre. Get expert prescription drug de addiction in Noida.",
+        "E": "Prescription Drug De Addiction in Noida | Simranshri Rehab Centre",
+        "F": "Trusted prescription drug addiction treatment & abuse treatment at Simranshri Rehabilitation Centre. Get expert prescription drug de addiction in Noida."
+      }
+    },
+    {
+      "row": 56,
+      "cols": {
+        "A": "",
+        "B": "Prescription Drug Abuse Treatment",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 57,
+      "cols": {
+        "A": "",
+        "B": "Prescription Drug De Addiction in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 58,
+      "cols": {
+        "A": "https://simranshrirehab.com/poly-substance-addiction/",
+        "B": "Poly Substance Addiction Treatment",
+        "C": "Poly Substance Addiction Treatment in Noida | Simranshri",
+        "D": "Get expert poly substance addiction treatment in Noida at Simranshri Rehabilitation Centre. We offer personalized care & 24/7 support. Call today!",
+        "E": "Poly Substance Addiction Treatment in Noida | Simranshri Rehabilitation Centre",
+        "F": "Overcome multiple drug dependencies with expert care at Simranshri Rehabilitation Centre in Noida. Comprehensive recovery plans, 24/7 supervision, and confidential support."
+      }
+    },
+    {
+      "row": 59,
+      "cols": {
+        "A": "",
+        "B": "Poly Substance Addiction Treatment in Noida",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 60,
+      "cols": {
+        "A": "https://simranshrirehab.com/tobacco-addiction-treatment/",
+        "B": "Tobacco Addiction Treatment ",
+        "C": "Tobacco Addiction Treatment | Simranshri Rehabilitation Centre",
+        "D": "Overcome smoking and tobacco habits with expert Tobacco Addiction Treatment at Simranshri Rehabilitation Centre. Start your personalized recovery journey today.",
+        "E": "Tobacco Addiction Treatment | Simranshri Rehabilitation Centre",
+        "F": "Break free from tobacco dependency with personalized therapy and professional care at Simranshri Rehabilitation Centre. Reach out now for expert guidance."
+      }
+    },
+    {
+      "row": 61,
+      "cols": {
+        "A": "https://simranshrirehab.com/nasha-mukti-kendra-noida/",
+        "B": "Nasha Mukti Kendra in Noida",
+        "C": "Best Nasha Mukti Kendra in Noida, NCR | Simranshri",
+        "D": "Premier Nasha Mukti Kendra in Noida & NCR. Simranshri Rehabilitation Centre offers 24/7 care, expert therapy, detox, and personalized recovery plans. Call today.",
+        "E": "Trusted Nasha Mukti Kendra in Noida & NCR | Simranshri Rehab",
+        "F": "Seeking a reliable Nasha Mukti Kendra in Noida or NCR? Simranshri Rehabilitation Centre provides medical detox, therapy, and confidential 24/7 addiction care."
+      }
+    },
+    {
+      "row": 62,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra ",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 63,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in NCR",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 64,
+      "cols": {
+        "A": "https://simranshrirehab.com/12-step-program/",
+        "B": "12 Step Addiction Recovery Program",
+        "C": "12 Step Addiction Recovery Program | Simranshri Rehab",
+        "D": "Start your journey with our 12 Step Addiction Recovery Program at Simranshri Rehabilitation Centre. Professional care and compassionate support for lasting healing.",
+        "E": "12 Step Addiction Recovery | Simranshri Rehab Centre",
+        "F": "Reclaim your life with our proven 12 Step Addiction Recovery Program. Discover holistic healing and expert support at Simranshri Rehabilitation Centre."
+      }
+    },
+    {
+      "row": 65,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-ghaziabad/",
+        "B": "Rehab Centre in Ghaziabad",
+        "C": "Rehab Centre & Nasha Mukti Kendra in Ghaziabad | Simranshri",
+        "D": "Leading Nasha Mukti Kendra & Rehab Centre in Ghaziabad. Simranshri Rehabilitation Centre offers expert addiction treatment & care. Call for top recovery help!",
+        "E": "Nasha Mukti Kendra & Rehab Centre in Ghaziabad | Simranshri",
+        "F": "Looking for a trusted Nasha Mukti Kendra or Rehab Centre in Ghaziabad? Simranshri Rehabilitation Centre provides compassionate, expert addiction recovery support."
+      }
+    },
+    {
+      "row": 66,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Ghaziabad ",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 67,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-faridabad/",
+        "B": "Rehab Centre in Faridabad",
+        "C": "Rehab Centre in Faridabad | Nasha Mukti Kendra | Simranshri",
+        "D": "Looking for a trusted Rehab Centre in Faridabad? Simranshri Rehabilitation Centre offers expert addiction recovery & holistic care. Call our Nasha Mukti Kendra today.",
+        "E": "Best Rehab Centre & Nasha Mukti Kendra in Faridabad | Simranshri",
+        "F": "Get compassionate, expert addiction recovery care at Simranshri Rehabilitation Centre in Faridabad. De-addiction & holistic therapy available 24/7."
+      }
+    },
+    {
+      "row": 68,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Faridabad",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 69,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-gurugram/",
+        "B": "Rehab Centre in Gurugram",
+        "C": "Rehab Centre in Gurugram | Simranshri Rehabilitation Centre",
+        "D": "Simranshri Rehabilitation Centre is a leading Rehab Centre and Nasha Mukti Kendra in Gurugram, providing expert addiction treatment & care. Call today!",
+        "E": "Simranshri Rehabilitation Centre | Top Rehab & Nasha Mukti Kendra in Gurugram",
+        "F": "Transform your life with Simranshri Rehabilitation Centre. Premier Rehab Centre & Nasha Mukti Kendra in Gurugram offering compassionate, holistic addiction treatment."
+      }
+    },
+    {
+      "row": 70,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Gurugram",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 71,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-agra/",
+        "B": "Rehab Centre in Agra",
+        "C": "Best Rehab Centre in Agra | Simranshri Rehabilitation Centre",
+        "D": "Leading Nasha Mukti Kendra in Agra. Simranshri Rehabilitation Centre offers expert addiction recovery, detox, & mental health support. Start your healing today.",
+        "E": "Nasha Mukti Kendra in Agra | Simranshri Rehabilitation Centre",
+        "F": "Leading Nasha Mukti Kendra in Agra. Simranshri Rehabilitation Centre offers expert addiction recovery, detox, & mental health support. Start your healing today."
+      }
+    },
+    {
+      "row": 72,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Agra",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 73,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-chandigarh/",
+        "B": "Rehab Centre in Chandigarh",
+        "C": "Best Rehab Centre in Chandigarh | Simranshri Nasha Mukti Kendra",
+        "D": "Looking for a trusted Rehab Centre in Chandigarh? Simranshri Rehabilitation Centre offers expert Nasha Mukti Kendra treatments for long-term addiction recovery.",
+        "E": "Best Rehab Centre in Chandigarh | Simranshri Nasha Mukti Kendra",
+        "F": "Find compassionate care at Simranshri Rehabilitation Centre—the leading Rehab Centre & Nasha Mukti Kendra in Chandigarh offering dedicated, 24/7 addiction treatment."
+      }
+    },
+    {
+      "row": 74,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Chandigarh",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 75,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-meerut/",
+        "B": "Rehab Centre in Meerut",
+        "C": "Top Rehab Centre in Meerut | Simranshri Rehabilitation Centre",
+        "D": "Best Nasha Mukti Kendra in Meerut for addiction recovery. Simranshri Rehabilitation Centre offers expert care, detox, and counseling. Call today!",
+        "E": "Leading Rehab Centre in Meerut | Simranshri Rehabilitation",
+        "F": "Overcome addiction with expert care at Simranshri Rehabilitation Centre, the trusted Nasha Mukti Kendra in Meerut. Start your healing journey today."
+      }
+    },
+    {
+      "row": 76,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Meerut",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 77,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-lucknow/",
+        "B": "Rehab Centre in Lucknow",
+        "C": "Best Rehab Centre in Lucknow | Simranshri Rehabilitation",
+        "D": "Looking for a trusted Nasha Mukti Kendra in Lucknow? Simranshri Rehabilitation Centre offers expert addiction treatment & care. Call for consultation!",
+        "E": "Best Rehab Centre & Nasha Mukti Kendra in Lucknow | Simranshri",
+        "F": "Overcome addiction with expert medical care and compassionate counseling at Simranshri Rehabilitation Centre in Lucknow. Start your recovery journey today."
+      }
+    },
+    {
+      "row": 78,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Lucknow",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 79,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-jaipur/",
+        "B": "Rehab Centre in Jaipur",
+        "C": "Rehab Centre in Jaipur | Nasha Mukti Kendra | Simranshri",
+        "D": "Simranshri Rehabilitation Centre is the leading Nasha Mukti Kendra in Jaipur offering compassionate addiction recovery, detoxification, and 24/7 care. Call today.",
+        "E": "Best Rehab Centre & Nasha Mukti Kendra in Jaipur | Simranshri",
+        "F": "Overcome addiction with expert care at Simranshri Rehabilitation Centre in Jaipur. Premium detox, mental wellness programs, and 24/7 support. Start your recovery now."
+      }
+    },
+    {
+      "row": 80,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Jaipur",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 81,
+      "cols": {
+        "A": "https://simranshrirehab.com/rehab-centre-kanpur/",
+        "B": "Rehab Centre in Kanpur",
+        "C": "Rehab Centre in Kanpur | Simranshri Rehabilitation Centre",
+        "D": "Looking for a trusted Nasha Mukti Kendra in Kanpur? Simranshri Rehabilitation Centre offers expert addiction recovery & mental healthcare. Start healing today!",
+        "E": "Best Rehab Centre & Nasha Mukti Kendra in Kanpur | Simranshri",
+        "F": "Break free from addiction with personalized care at Simranshri Rehabilitation Centre in Kanpur. Safe, compassionate, and effective recovery programs."
+      }
+    },
+    {
+      "row": 82,
+      "cols": {
+        "A": "",
+        "B": "Nasha Mukti Kendra in Kanpur",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      }
+    },
+    {
+      "row": 83,
+      "cols": {
+        "A": "",
+        "B": ""
+      }
+    }
+  ]
+}

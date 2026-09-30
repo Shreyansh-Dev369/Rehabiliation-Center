@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="boll" cx="0.4" cy="0.4" r="0.8">
+      <stop offset="0%" stop-color="#C4A582"/>
+      <stop offset="60%" stop-color="#8B6843"/>
+      <stop offset="100%" stop-color="#4F3623"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EDE6DA"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#3B2817"/>
+      <stop offset="100%" stop-color="#5A3F28"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+
+  <!-- Main stem -->
+  <path d="M 100 200 Q 300 260 480 420 Q 620 560 700 850"
+        stroke="url(#stem)" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Branches -->
+  <path d="M 200 240 Q 280 180 340 120" stroke="url(#stem)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 320 320 Q 400 280 440 200" stroke="url(#stem)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 440 390 Q 520 350 560 280" stroke="url(#stem)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 520 490 Q 620 470 680 410" stroke="url(#stem)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 580 610 Q 680 600 740 550" stroke="url(#stem)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 630 740 Q 720 730 770 690" stroke="url(#stem)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Cotton bolls (dried, brown pods) -->
+  <g opacity="0.95">
+    <ellipse cx="340" cy="115" rx="42" ry="54" fill="url(#boll)"/>
+    <ellipse cx="335" cy="108" rx="20" ry="28" fill="#2A1B0C" opacity="0.45"/>
+    <path d="M 320 90 Q 340 70 360 90 M 315 110 Q 340 98 365 110 M 320 130 Q 340 145 360 130" stroke="#2A1B0C" stroke-width="1.5" fill="none" opacity="0.55"/>
+  </g>
+
+  <g opacity="0.95">
+    <ellipse cx="440" cy="195" rx="38" ry="50" fill="url(#boll)"/>
+    <ellipse cx="436" cy="189" rx="18" ry="25" fill="#2A1B0C" opacity="0.45"/>
+    <path d="M 420 175 Q 440 158 460 175 M 418 195 Q 440 184 462 195 M 422 215 Q 440 228 458 215" stroke="#2A1B0C" stroke-width="1.5" fill="none" opacity="0.55"/>
+  </g>
+
+  <g opacity="0.95">
+    <ellipse cx="560" cy="275" rx="44" ry="56" fill="url(#boll)"/>
+    <ellipse cx="555" cy="268" rx="22" ry="30" fill="#2A1B0C" opacity="0.45"/>
+    <path d="M 540 250 Q 560 232 580 250 M 535 275 Q 560 262 585 275 M 540 300 Q 560 315 580 300" stroke="#2A1B0C" stroke-width="1.5" fill="none" opacity="0.55"/>
+  </g>
+
+  <g opacity="0.95">
+    <ellipse cx="680" cy="405" rx="40" ry="52" fill="url(#boll)"/>
+    <ellipse cx="675" cy="399" rx="19" ry="27" fill="#2A1B0C" opacity="0.45"/>
+    <path d="M 660 385 Q 680 368 700 385 M 658 405 Q 680 393 702 405 M 662 425 Q 680 440 698 425" stroke="#2A1B0C" stroke-width="1.5" fill="none" opacity="0.55"/>
+  </g>
+
+  <g opacity="0.95">
+    <ellipse cx="740" cy="545" rx="42" ry="54" fill="url(#boll)"/>
+    <ellipse cx="735" cy="538" rx="20" ry="28" fill="#2A1B0C" opacity="0.45"/>
+    <path d="M 720 525 Q 740 508 760 525 M 718 545 Q 740 533 762 545 M 722 568 Q 740 582 758 568" stroke="#2A1B0C" stroke-width="1.5" fill="none" opacity="0.55"/>
+  </g>
+
+  <g opacity="0.95">
+    <ellipse cx="770" cy="685" rx="38" ry="50" fill="url(#boll)"/>
+    <ellipse cx="765" cy="679" rx="18" ry="25" fill="#2A1B0C" opacity="0.45"/>
+    <path d="M 750 665 Q 770 648 790 665 M 748 685 Q 770 673 792 685 M 752 705 Q 770 718 788 705" stroke="#2A1B0C" stroke-width="1.5" fill="none" opacity="0.55"/>
+  </g>
+
+  <!-- Small twigs and detail -->
+  <path d="M 260 260 L 240 240" stroke="url(#stem)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 380 360 L 365 345" stroke="url(#stem)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 500 450 L 485 440" stroke="url(#stem)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+</svg>
