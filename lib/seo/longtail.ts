@@ -460,7 +460,7 @@ export function getLongTailPages(): LongTailPage[] {
  faqs: buildFaqs(city, cluster),
  };
  }),
- ).filter((page) => page.slug !== 'de-addiction-counselling-in-noida');
+  ).filter((page) => page.slug !== 'de-addiction-counselling-in-noida');
 }
 
 export function getLongTailPage(slug: string): LongTailPage | null {
